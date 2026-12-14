@@ -1,0 +1,11 @@
+{
+  "name": "umo-knowledge",
+  "version": "0.1.0",
+  "description": "UMO Knowledge MCP: read-only landscape facts on services, APIs, documents, gaps and drift. VPN only.",
+  "author": {
+    "name": "UMO Platform Team"
+  },
+  "keywords": ["umo", "umo-knowledge", "knowledge", "architecture", "landscape", "mcp", "read-only"],
+  "license": "UNLICENSED",
+  "logo": "./assets/umo.png"
+}

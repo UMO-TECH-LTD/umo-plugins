@@ -90,6 +90,18 @@
       "license": "UNLICENSED",
       "category": "productivity",
       "keywords": ["umo", "umo-go", "go", "golang", "go-coder", "hexagonal", "devkit", "proto-api", "go-work", "atlas", "nats", "temporal"]
+    },
+    {
+      "name": "umo-knowledge",
+      "source": "./plugins/umo-knowledge",
+      "description": "UMO Knowledge MCP: read-only landscape facts on services, APIs, documents, gaps and drift. MCP only, no hooks. Needs the company VPN and a control-auth API key.",
+      "version": "0.1.0",
+      "author": {
+        "name": "UMO Platform Team"
+      },
+      "license": "UNLICENSED",
+      "category": "productivity",
+      "keywords": ["umo", "umo-knowledge", "knowledge", "architecture", "landscape", "mcp", "read-only"]
     }
   ]
 }
