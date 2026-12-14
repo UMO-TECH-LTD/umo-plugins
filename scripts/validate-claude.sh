@@ -72,6 +72,8 @@ for f in plugins/*/agents/*.md; do
 done
 
 echo
+python3 scripts/check-kb.py
+
 echo "== claude plugin validate =="
 if command -v claude >/dev/null 2>&1; then
   claude plugin validate .

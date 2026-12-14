@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "umo-knowledge": {
+      "url": "https://knowledge.umo.dev/mcp",
+      "bearer_token_env_var": "UMO_KNOWLEDGE_MCP_KEY"
+    }
+  }
+}

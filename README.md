@@ -8,11 +8,12 @@ Plugin marketplace shipping plugins to **Cursor**, **Codex**, and **Claude Code*
 - **`umo-jira-tracker`** — Automates the daily JIRA developer workflow: syncs unresolved tickets into a local Beads database (Story-as-epic mapping), drives bead-by-bead work with AC refinement, creates GitLab MRs via `glab`/GitLab MCP using STD-JIRA naming, and syncs outcomes (MR links, transitions, new sub-tasks) back to JIRA with approval gates. Ships skills (`jira-tracker-setup`, `jira-sync`, `jira-bead-bridge`, `gitlab-mr`, `jira-sync-back`) and slash commands (`/setup`, `/sync`, `/work`, `/create`, `/commit`, `/mr`, `/close`).
 - **`umo-mr`** — Org-default `/mr` command for creating GitLab merge requests in any repo, active whenever the developer or agent wants to create one: parses intent, autodetects the repo's default branch, always creates a new branch, plans conventional commits, previews, pushes, creates the MR via `glab` (preferred) or GitLab MCP (fallback), and optionally syncs JIRA. Ships trunk-based, squash-merge, commitlint-safe defaults (ported from the `saas` repo), overridable per repo via `.umo/mr.json`. Ships the `gitlab-mr` skill, the `/mr` command, and an always-on rule.
 - **`umo-go`** — **Go** on the UMO platform: the **`go-coder`** agent, an always-on **`go-awareness`** rule, and the house Go skill set — `go-hex-service`, `go-service-architect`, `go-google-style`, `go-atlas-migrations`, `go-local-module-dev` (the `go.work` loop for unreleased `proto-api` / `devkit`), `go-dockerfile`, `go-quality-gates`, plus the devkit clients (`nats-events`, `featurescript-client`, `auditlog-client`, `remote-config`, `sentry-integration`, `pyroscope-integration`). Mostly vendored from the `saas` repo's Cursor skills and rules so Claude Code and Codex can load them too.
+- **`umo-knowledge`** — UMO Knowledge MCP (`umo-knowledge`, `https://knowledge.umo.dev/mcp`). MCP only: no hooks, skills or rules. Read-only landscape facts on services, APIs, documents, gaps and drift. Needs the company VPN and `UMO_KNOWLEDGE_MCP_KEY`.
 
 | Host | Marketplace file | Plugin manifest | MCP config |
 |---|---|---|---|
 | Cursor | `.cursor-plugin/marketplace.json` | `plugins/<name>/.cursor-plugin/plugin.json` | `plugins/<name>/mcp.json` |
-| Codex | per-plugin (point Codex at `plugins/<name>/`) | `plugins/<name>/.codex-plugin/plugin.json` | `plugins/<name>/.mcp.json` |
+| Codex | per-plugin (point Codex at `plugins/<name>/`) | `plugins/<name>/.codex-plugin/plugin.json` | The file named by `mcpServers` in the manifest, such as `plugins/umo-knowledge/codex.mcp.json` |
 | Claude Code | `.claude-plugin/marketplace.json` | `plugins/<name>/.claude-plugin/plugin.json` | inline in plugin manifest (`mcpServers`) |
 
 ## Requirements

@@ -1,0 +1,27 @@
+{
+  "name": "umo-knowledge",
+  "version": "0.1.0",
+  "description": "UMO Knowledge MCP: read-only landscape facts on services, APIs, documents, gaps and drift.",
+  "author": {
+    "name": "UMO Platform Team"
+  },
+  "keywords": ["umo", "umo-knowledge", "knowledge", "architecture", "landscape", "mcp", "read-only"],
+  "license": "UNLICENSED",
+  "mcpServers": "./codex.mcp.json",
+  "interface": {
+    "displayName": "UMO Knowledge",
+    "shortDescription": "Read-only UMO Knowledge MCP. VPN only.",
+    "longDescription": "Bundled MCP config for UMO Knowledge at knowledge.umo.dev. Search the landscape, read entities and documents, and list gaps, drift and findings. Needs the company VPN and a control-auth API key.",
+    "developerName": "UMO Platform Team",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "defaultPrompt": [
+      "Which services call the payments API?",
+      "Show the open landscape gaps for the crypto domain.",
+      "Where does the landscape drift from the code?"
+    ],
+    "brandColor": "#0052CC",
+    "composerIcon": "./assets/umo.png",
+    "logo": "./assets/umo.png"
+  }
+}

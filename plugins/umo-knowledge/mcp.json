@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "umo-knowledge": {
+      "url": "https://knowledge.umo.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:UMO_KNOWLEDGE_MCP_KEY}"
+      }
+    }
+  }
+}

@@ -41,6 +41,11 @@
       "name": "umo-go",
       "source": "plugins/umo-go",
       "description": "UMO Go — go-coder agent, always-on go-awareness rule, and the house Go skill set (hexagonal layout, Google Go style, Atlas migrations, devkit clients, Dockerfile rules, quality gates, go.work for unreleased platform modules)."
+    },
+    {
+      "name": "umo-knowledge",
+      "source": "plugins/umo-knowledge",
+      "description": "UMO Knowledge MCP: read-only landscape facts on services, APIs, documents, gaps and drift. MCP only, no hooks. Needs the company VPN and a control-auth API key."
     }
   ]
 }

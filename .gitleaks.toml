@@ -53,6 +53,9 @@ paths = [
       '''(?i)skills/[a-z0-9\-]+/SKILL''',
       # Shell helper in scripts/validate-claude.sh — a function name, not a token.
       '''check_yaml_frontmatter''',
+      # Name of the env variable that holds the UMO Knowledge key (plugins/umo-knowledge).
+      # A variable name, not a value. The rule below blocks a committed value.
+      '''^UMO_KNOWLEDGE_MCP_KEY$''',
     ]
     paths = [
       '''\.gitleaks\.toml''',
@@ -74,3 +77,13 @@ paths = [
     regexes = [
       '''\$\{?env:BRAIN_MCP_API_KEY\}?''',
     ]
+
+# ─────────────────────────────────────────────────────────────────────
+# UMO_KNOWLEDGE_MCP_KEY literal must never be committed (env placeholder only).
+# ─────────────────────────────────────────────────────────────────────
+
+[[rules]]
+  id          = "umo-knowledge-mcp-key-literal"
+  description = "UMO_KNOWLEDGE_MCP_KEY literal must never be committed (env placeholder only)"
+  regex       = '''(?i)UMO[_-]?KNOWLEDGE[_-]?MCP[_-]?KEY\s*[=:]\s*['"]?[A-Za-z0-9._\-]{16,}['"]?'''
+  tags        = ["umo-plugins", "umo-knowledge"]
